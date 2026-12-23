@@ -1,3 +1,3 @@
 # adrianaphil.github.io
 Mywebsite
-www.adriana-alcarazsanchez.xyz/
+https://adrianaalcarazsanchez.github.io/mywebsite/
